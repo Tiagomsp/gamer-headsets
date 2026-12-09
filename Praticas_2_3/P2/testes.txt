@@ -1,0 +1,22 @@
+Testes de validação do formulário de inscrição
+
+Oficina selecionada: Oficina 1
+
+Teste 1 – Campo vazio
+O navegador impediu a submissão porque o preenchimento do campo é obrigatório (required).
+
+Teste 2 – Valor 0
+O navegador impediu a submissão porque o número mínimo de lugares é 1 (min="1").
+
+Teste 3 – Valor 1,5
+O navegador impediu a submissão porque apenas são aceites números inteiros (step="1").
+
+Teste 4 – Valor 2
+O navegador permitiu a submissão porque o valor introduzido é um número inteiro igual ou superior a 1.
+
+Valores enviados no URL:
+Lugares=2
+Oficina=Oficina+1
+
+Conclusão:
+A validação nativa do HTML funciona corretamente, impedindo a submissão de valores inválidos.

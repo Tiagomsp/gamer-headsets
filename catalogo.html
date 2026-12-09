@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Catálogo</title>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="comparar.html">Comparar</a>
+    </nav>
+
+    <main>
+
+        <ul class="categorias">
+            <li>
+                <h1 id="categorias" style="padding-left: 30px;">Catálogo</h1>
+                <a href="#semfios">Headsets sem fios</a> |
+                <a href="#comfios">Headsets com fios</a>
+            </li>
+        </ul>
+        <form method="get" action="#categorias" class="pesquisa-catalogo">
+
+            <div class="campo">
+                <label for="pesquisa">Pesquisar produtos</label>
+                <input type="search" id="pesquisa" name="pesquisa" class="controlo">
+            </div>
+
+            <div class="campo">
+                <label for="filtro-categoria">Categoria</label>
+                <select id="filtro-categoria" name="categoria">
+                    <option value="todas">Todas as categorias</option>
+                    <option value="semfios">Headsets sem fios</option>
+                    <option value="comfios">Headsets com fios</option>
+                </select>
+            </div>
+
+            <button type="submit">Pesquisar</button>
+
+        </form>
+
+
+        <!-- Headsets sem fios -->
+        <section>
+            <h2 id="semfios">Headsets sem fios</h2>
+
+            <div class="grelha-produtos">
+
+                <section class="produto">
+                    <h3 id="Blackshark">Headset Blackshark v3</h3>
+
+                    <img src="imagens/razer.jpg" alt="Razer Blackshark v3" width="100">
+
+                    <dl>
+                        <dt>Ligação</dt>
+                        <dd>Wireless</dd>
+                        <dt>Peso(g)</dt>
+                        <dd>290g</dd>
+                    </dl>
+
+                    <p>
+                        Os Razer BlackShark V3 X HyperSpeed são auscultadores gaming sem fios concebidos para oferecer
+                        desempenho de nível profissional em esports, combinando leveza extrema, áudio de alta fidelidade
+                        e conectividade versátil.
+                    </p>
+
+                    <p>Preço original: <del>135,99 €</del></p>
+                    <p><strong>109,99 €</strong></p>
+
+                    <form method="get" action="carrinho.html">
+                        <label for="quantidade-blackshark">Quantidade</label>
+                        <input type="number" id="quantidade-blackshark" name="Quantidade" required min="1" step="1"
+                            class="controlo">
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+
+                    <form method="get" action="comparar.html">
+                        <label for="comparar-blackshark">Comparar</label>
+                        <button type="submit">Adicionar á comparação</button>
+                    </form>
+                </section>
+
+                <section class="produto">
+                    <h3 id="Sony">Sony Inzone H9 II wireless</h3>
+
+                    <img src="imagens/GG25_WH-G910N_Product_intro_05_M.webp" alt="Headset Sony INZONE H9 II"
+                        width="150">
+
+                    <dl>
+                        <dt>Ligação</dt>
+                        <dd>Wireless</dd>
+                        <dt>Peso(g)</dt>
+                        <dd>260g</dd>
+                    </dl>
+
+                    <p>
+                        Desenvolvidos com a colaboração da Fnatic, os H9 II oferecem uma nitidez de som de nível
+                        profissional com diafragmas de compósito de carbono e avançado Noise Cancelling.
+                        Com um peso reduzido de 260 g, são concebidos para longas sessões de gaming, com um
+                        microfone de boom que reduz o ruído ambiente e dupla conetividade sem fios para manter
+                        o jogo e chat sincronizados.
+                    </p>
+
+                    <p>Preço original: <del>199,99 €</del></p>
+                    <p><strong>139,99 €</strong></p>
+
+                    <form method="get" action="carrinho.html">
+                        <label for="quantidade-sony">Quantidade</label>
+                        <input type="number" id="quantidade-sony" name="Quantidade" required min="1" step="1"
+                            class="controlo">
+                        <button type="submit">Adicionar ao carrinho</button>
+
+                    </form>
+                    <form method="get" action="comparar.html">
+                        <label for="comparar-blackshark">Comparar</label>
+                        <button type="submit">Adicionar á comparação</button>
+                    </form>
+                </section>
+
+                <section class="produto">
+                    <h3 id="HyperX">Headset HyperX Cloud Alpha Wireless</h3>
+
+                    <img src="imagens/hyperxalpha.jpg" alt="Headset HyperX" width="100">
+
+                    <dl>
+                        <dt>Ligação</dt>
+                        <dd>Wireless</dd>
+                        <dt>Peso(g)</dt>
+                        <dd>317g</dd>
+                    </dl>
+
+                    <p>
+                        Obtenha até 300 horas de autonomia com uma carga única e jogue por mais de uma semana
+                        sem ter de carregar por longos períodos.
+                    </p>
+
+                    <p>Preço original: <del>120 €</del></p>
+                    <p><strong>99,99 €</strong></p>
+
+                    <p><strong>Poucas unidades</strong></p>
+
+                    <form method="get" action="carrinho.html">
+                        <label for="quantidade-hyperx">Quantidade</label>
+                        <input type="number" id="quantidade-hyperx" name="Quantidade" required min="1" step="1"
+                            class="controlo">
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                    <form method="get" action="comparar.html">
+                        <label for="comparar-blackshark">Comparar</label>
+                        <button type="submit">Adicionar á comparação</button>
+                    </form>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Headsets com fios -->
+        <section>
+            <h2 id="comfios">Headsets com fios</h2>
+
+            <div class="grelha-produtos">
+
+                <section class="produto">
+                    <h3 id="Nova3">Steelseries Arctis Nova 3</h3>
+
+                    <img src="imagens/nova3.png" alt="Headset Steelseries Arctis Nova 3" width="150">
+
+                    <dl>
+                        <dt>Ligação</dt>
+                        <dd>USB</dd>
+                        <dt>Peso(g)</dt>
+                        <dd>180g</dd>
+                    </dl>
+
+                    <p>
+                        Headset leve com 4 pontos de ajuste no sistema ComfortMAX para o ajuste perfeito,
+                        a escolha económica para o seu setup.
+                    </p>
+
+                    <p>Preço original: <del>59,99 €</del></p>
+                    <p><strong>49,99 €</strong></p>
+
+                    <form method="get" action="carrinho.html">
+                        <label for="quantidade-nova3">Quantidade</label>
+                        <input type="number" id="quantidade-nova3" name="Quantidade" required min="1" step="1"
+                            class="controlo">
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                    <form method="get" action="comparar.html">
+                        <label for="comparar-blackshark">Comparar</label>
+                        <button type="submit">Adicionar á comparação</button>
+                    </form>
+                </section>
+
+                <section class="produto">
+                    <h3 id="kraken">Razer Kraken X</h3>
+
+                    <img src="imagens/razerkrak.jpg" alt="Headset Razer Kraken X" width="100">
+
+                    <dl>
+                        <dt>Ligação</dt>
+                        <dd>USB</dd>
+                        <dt>Peso(g)</dt>
+                        <dd>240g</dd>
+                    </dl>
+
+                    <p>
+                        Conforto Ultraleve.
+                        E se dissermos que podes ter uma imersão completa nos jogos sem sentir que estás a usar
+                        um headset? Conhece o Razer Kraken X. Ultraleve com apenas 250 g e ultraimersivo com
+                        som surround 7.1. Sente e aproveita horas e horas de jogo, nunca foi tão fácil jogar
+                        por longos períodos.
+                    </p>
+
+                    <p class="preco">Preço original: <del>49,99 €</del></p>
+                    <p><strong class="preco">39,99 €</strong></p>
+
+                    <p><strong>Sem stock</strong></p>
+
+                    <form method="get" action="catalogo.html#kraken">
+                        <label for="nome-reposicao">Nome</label>
+                        <input type="text" id="nome-reposicao" name="nome" required>
+
+                        <label for="quantidade-reposicao">Quantidade pretendida</label>
+                        <select id="quantidade-reposicao" name="quantidade">
+                            <option value="1">1 unidade</option>
+                            <option value="2">2 unidades</option>
+                            <option value="3">3 unidades</option>
+                        </select>
+
+                        <button type="submit">Avisar quando disponível</button>
+                    </form>
+                    <form method="get" action="comparar.html">
+                        <label for="comparar-blackshark">Comparar</label>
+                        <button type="submit">Adicionar á comparação</button>
+                    </form>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- Guia de escolha -->
+        <section>
+            <h2>Guia de Escolha</h2>
+
+            <details>
+                <summary>
+                    Qual é o melhor headset para quem procura liberdade de movimentos enquanto joga?
+                </summary>
+
+                <p>
+                    Para essa situação recomendamos o Razer Blackshark V3, pela sua ligação sem fios
+                    e autonomia de 70 horas.
+                </p>
+            </details>
+
+            <details>
+                <summary>E se procurar mais autonomia?</summary>
+
+                <p>
+                    Nós temos uma recomendação nas nossas campanhas para essa situação:
+                    os HyperX Cloud Alpha têm até 300h de autonomia com qualidade e conforto.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    E se o que procuro é um headset de qualidade a um preço acessível?
+                </summary>
+
+                <p>
+                    A nossa recomendação seria, sem dúvida, o Steelseries Arctis Nova 3 pelo seu
+                    preço acessível de 49,99 € e qualidade excelente.
+                </p>
+            </details>
+        </section>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+A vantagem de utilizar uma folha de estilos partilhada é poder alterar a aparência de várias páginas através de um único ficheiro CSS, sem ter de modificar os ficheiros HTML ou criar várias folhas de estilos.

@@ -1,0 +1,13 @@
+h1 {
+    color: #3367b6;
+}
+
+p {
+    border: 1px solid #536459;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.aviso {
+    font-weight: bold;
+}
