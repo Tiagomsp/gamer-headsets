@@ -56,3 +56,9 @@ Projeto desenvolvido durante a formação de Programação Web, com orientação
 **Tiago Pinto**
 
 Projeto desenvolvido para fins de aprendizagem e consolidação de conhecimentos na área do desenvolvimento web.Pagina Loja HTML
+
+## Melhorias futuras
+
+- Melhorar o design da loja.
+- Adicionar novas funcionalidades ao catálogo.
+- Melhorar a experiência de utilização.
